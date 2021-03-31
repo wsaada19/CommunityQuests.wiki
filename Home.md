@@ -1,5 +1,11 @@
 ## Table of Contents
 * [Summary](#Summary)
+* [Installation](#Installation)
+* [Commands](#Commands)
+* [Configuration](#Configuration)
+* [Cooperative vs. Competitive](#Competitive vs. Cooperative)
+* [Rewards](#rewards (optional))
+* [Objective Types](#Objective Types)
 ## Summary
 The Community Quests plugin allows server owners and administers to create server-wide quests for players to participate in either
 working together or working against each other. 
@@ -115,7 +121,7 @@ from above, the quest will end once a single player gets 100 kills for the corre
 Money/experience awards work the same way as cooperative quests. If the money reward is 1000 the winner of the competition will get 1000. If Player1 came in second with 70 kills, he or she will get 700. The winner is the only person who will get items in a competitive quest.
 Think of it as more of a challenge than a quest.
 
-### Quest Types
+### Objective Types
 - donate - these quests require players to donate a specified number of a given material. The /cq donate command will open a GUI where the player can donate their items. (The items will be gone forever once placed!)
 
 - mobkill - activated when you kill an entity, use entities list to set the mobs to be killed
