@@ -122,9 +122,9 @@ Money/experience awards work the same way as cooperative quests. If the money re
 Think of it as more of a challenge than a quest.
 
 ## Objectives
-- donate - these quests require players to donate a specified number of a given material. The /cq donate command will open a GUI where the player can donate their items. (The items will be gone forever once placed!)
+- **donate **- these quests require players to donate a specified number of a given material. The /cq donate command will open a GUI where the player can donate their items. (The items will be gone forever once placed!)
 
-- **mobkill**- activated when you kill an entity, use entities list to set the mobs to be killed
+- **mobkill** - activated when you kill an entity, use entities list to set the mobs to be killed
 - **catchfish**- catch a given number of fish 
 - **playerkill**- kill other players
 - **blockbreak**- break a block specified in the materials list in the configuration  
