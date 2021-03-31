@@ -3,9 +3,9 @@
 * [Installation](#Installation)
 * [Commands](#Commands)
 * [Configuration](#Configuration)
-* [Cooperative vs. Competitive](#Competitive%20vs.%20Cooperative)
-* [Rewards](#rewards (optional))
-* [Objective Types](#Objective+Types)
+* [Rewards](#Reqards)
+* [Objective Types](#Objectives)
+
 ## Summary
 The Community Quests plugin allows server owners and administers to create server-wide quests for players to participate in either
 working together or working against each other. 
@@ -80,7 +80,7 @@ You can include patterns in the blocks list such as 'Ore', and every material th
 This is an optional field for the following quest types: mobkill, projectilekill.
 If empty or not used then all mob types will be included.
 
-#### rewards (optional)
+## Rewards
 The rewards are given to players after completing the quest. There are four types of rewards: money, experience, command, and item rewards. Experience and money rewards are earned based on how much you contribute to the
 quest. Item rewards are given to everyone in cooperative quests, and to the winner in competitive quests.
 More reward options will be added in the future. Command rewards allow you to run a command for a given player when the quest completes.
@@ -121,7 +121,7 @@ from above, the quest will end once a single player gets 100 kills for the corre
 Money/experience awards work the same way as cooperative quests. If the money reward is 1000 the winner of the competition will get 1000. If Player1 came in second with 70 kills, he or she will get 700. The winner is the only person who will get items in a competitive quest.
 Think of it as more of a challenge than a quest.
 
-### Objective Types
+## Objectives
 - donate - these quests require players to donate a specified number of a given material. The /cq donate command will open a GUI where the player can donate their items. (The items will be gone forever once placed!)
 
 - mobkill - activated when you kill an entity, use entities list to set the mobs to be killed
