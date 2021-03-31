@@ -1,5 +1,5 @@
 ## Summary
-The Server Quests plugin allows server owners and administers to create server-wide quests for players to participate in either
+The Community Quests plugin allows server owners and administers to create server-wide quests for players to participate in either
 working together or working against each other. 
 
 ## Installation
