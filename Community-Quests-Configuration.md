@@ -1,11 +1,9 @@
-# Community Quests
-
 ## Summary
-The Server Quests plugin allows server owners and administers to create server wide quests for players to participate in either
+The Server Quests plugin allows server owners and administers to create server-wide quests for players to participate in either
 working together or working against each other. 
 
 ## Installation
-The jar for this plugin can be downloaded here [Spigot Link]. Add the jar file this to the plugin folder on your spigot server. See the guide below to configure quests to use on your server. There are no hard dependencies, however, if you have vault and 
+The jar for this plugin can be downloaded here [Spigot Link]. Add the jar file to the plugin folder on your spigot server. See the guide below to configure quests to use on your server. There are no hard dependencies, however, if you have vault and 
 an economy plugin installed you can give players money as a reward for completing quests.
 
 ## Commands 
@@ -33,7 +31,7 @@ Currently, the configuration file is the only way to create quest types. I hope 
 Under the Quests section quests can be created, the field (the example below uses ExampleQuest),
 must be unique.
 
-Here is an example of a quest where everyone on the server must work together to kill a combined 100 zombies, pigs and zombie pigmen to finish the quest. 
+Here is an example of a quest where everyone on the server must work together to kill a combined 100 zombies, pigs, and zombie pigmen to finish the quest. 
 ```yaml 
 Quests:
   ExampleQuest: # this value can be anything but it must be unique
