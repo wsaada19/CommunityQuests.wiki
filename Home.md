@@ -5,7 +5,7 @@
 * [Configuration](#Configuration)
 * [Cooperative vs. Competitive](#Competitive vs. Cooperative)
 * [Rewards](#rewards (optional))
-* [Objective Types](#Objective Types)
+* [Objective Types](#ObjectiveTypes)
 ## Summary
 The Community Quests plugin allows server owners and administers to create server-wide quests for players to participate in either
 working together or working against each other. 
